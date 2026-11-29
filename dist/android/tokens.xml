@@ -113,7 +113,7 @@
     <color name="ds_color_green_tertiary">#D6EDEB</color>
     <color name="ds_color_aqua_tertiary">#BDFCFF</color>
     <color name="ds_color_blue_tertiary">#D1E9FF</color>
-    <color name="ds_color_blugary_tertiary">#DDE1EC</color>
+    <color name="ds_color_bluegray_tertiary">#DDE1EC</color>
     <color name="ds_color_purple_tertiary">#E2D9EC</color>
     <color name="ds_color_indigo_tertiary">#F1D3FD</color>
     <color name="ds_color_pink_tertiary">#FFD1EF</color>
@@ -264,23 +264,23 @@
     <integer name="ds_typography_body_small_font_weight">400</integer>
     <integer name="ds_typography_body_xsmall_font_weight">400</integer>
 
-    <string name="ds_typography_display_xlarge_font_family" translatable="false">inter</string>
-    <string name="ds_typography_display_large_font_family" translatable="false">inter</string>
-    <string name="ds_typography_display_medium_font_family" translatable="false">inter</string>
-    <string name="ds_typography_display_small_font_family" translatable="false">inter</string>
-    <string name="ds_typography_heading_xxlarge_font_family" translatable="false">inter</string>
-    <string name="ds_typography_heading_xlarge_font_family" translatable="false">inter</string>
-    <string name="ds_typography_heading_large_font_family" translatable="false">inter</string>
-    <string name="ds_typography_heading_medium_font_family" translatable="false">inter</string>
-    <string name="ds_typography_heading_small_font_family" translatable="false">inter</string>
-    <string name="ds_typography_heading_xsmall_font_family" translatable="false">inter</string>
-    <string name="ds_typography_label_large_font_family" translatable="false">inter</string>
-    <string name="ds_typography_label_medium_font_family" translatable="false">inter</string>
-    <string name="ds_typography_label_small_font_family" translatable="false">inter</string>
-    <string name="ds_typography_label_xsmall_font_family" translatable="false">inter</string>
-    <string name="ds_typography_label_micro_font_family" translatable="false">inter</string>
-    <string name="ds_typography_body_large_font_family" translatable="false">inter</string>
-    <string name="ds_typography_body_medium_font_family" translatable="false">inter</string>
-    <string name="ds_typography_body_small_font_family" translatable="false">inter</string>
-    <string name="ds_typography_body_xsmall_font_family" translatable="false">inter</string>
+    <string name="ds_typography_display_xlarge_font_family" translatable="false">Inter</string>
+    <string name="ds_typography_display_large_font_family" translatable="false">Inter</string>
+    <string name="ds_typography_display_medium_font_family" translatable="false">Inter</string>
+    <string name="ds_typography_display_small_font_family" translatable="false">Inter</string>
+    <string name="ds_typography_heading_xxlarge_font_family" translatable="false">Inter</string>
+    <string name="ds_typography_heading_xlarge_font_family" translatable="false">Inter</string>
+    <string name="ds_typography_heading_large_font_family" translatable="false">Inter</string>
+    <string name="ds_typography_heading_medium_font_family" translatable="false">Inter</string>
+    <string name="ds_typography_heading_small_font_family" translatable="false">Inter</string>
+    <string name="ds_typography_heading_xsmall_font_family" translatable="false">Inter</string>
+    <string name="ds_typography_label_large_font_family" translatable="false">Inter</string>
+    <string name="ds_typography_label_medium_font_family" translatable="false">Inter</string>
+    <string name="ds_typography_label_small_font_family" translatable="false">Inter</string>
+    <string name="ds_typography_label_xsmall_font_family" translatable="false">Inter</string>
+    <string name="ds_typography_label_micro_font_family" translatable="false">Inter</string>
+    <string name="ds_typography_body_large_font_family" translatable="false">Inter</string>
+    <string name="ds_typography_body_medium_font_family" translatable="false">Inter</string>
+    <string name="ds_typography_body_small_font_family" translatable="false">Inter</string>
+    <string name="ds_typography_body_xsmall_font_family" translatable="false">Inter</string>
 </resources>

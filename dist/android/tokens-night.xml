@@ -84,7 +84,7 @@
     <color name="ds_color_pink_primary">#FF79D0</color>
     <color name="ds_color_pink_secondary">#6E0048</color>
     <color name="ds_color_content_pink">#FFFFFF</color>
-    <color name="ds_color_indigo_primary">#FF79D0</color>
+    <color name="ds_color_indigo_primary">#D67FF8</color>
     <color name="ds_color_indigo_secondary">#550674</color>
     <color name="ds_color_content_indigo">#FFFFFF</color>
     <color name="ds_color_purple_primary">#9E83C0</color>
@@ -113,7 +113,7 @@
     <color name="ds_color_green_tertiary">#388F85</color>
     <color name="ds_color_aqua_tertiary">#00B5BE</color>
     <color name="ds_color_blue_tertiary">#006DCC</color>
-    <color name="ds_color_blugary_tertiary">#53658D</color>
+    <color name="ds_color_bluegray_tertiary">#53658D</color>
     <color name="ds_color_purple_tertiary">#634289</color>
     <color name="ds_color_indigo_tertiary">#8E0AC2</color>
     <color name="ds_color_pink_tertiary">#CC0085</color>

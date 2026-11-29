@@ -942,7 +942,7 @@
   "Typography": {
     "Family": {
       "font-family-base": {
-        "$value": "inter",
+        "$value": "Inter",
         "$type": "string"
       }
     },

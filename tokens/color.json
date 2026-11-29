@@ -472,7 +472,7 @@
         "$value": "{Colors.blue.blue-200}",
         "$type": "color"
       },
-      "--ds-color-blugary-tertiary": {
+      "--ds-color-bluegray-tertiary": {
         "$value": "{Colors.blue gray.blue-gray-200}",
         "$type": "color"
       },
@@ -845,7 +845,7 @@
         "$type": "color"
       },
       "--ds-color-indigo-primary": {
-        "$value": "{Colors.pink.pink-500}",
+        "$value": "{Colors.indigo.indigo-500}",
         "$type": "color"
       },
       "--ds-color-indigo-secondary": {
@@ -960,7 +960,7 @@
         "$value": "{Colors.blue.blue-700}",
         "$type": "color"
       },
-      "--ds-color-blugary-tertiary": {
+      "--ds-color-bluegray-tertiary": {
         "$value": "{Colors.blue gray.blue-gray-700}",
         "$type": "color"
       },

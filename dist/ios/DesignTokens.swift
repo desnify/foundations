@@ -435,7 +435,7 @@ struct DS {
     }
     static let colorIndigoPrimary = UIColor { tc in
         tc.userInterfaceStyle == .dark
-            ? UIColor(hex: "#ff79d0")
+            ? UIColor(hex: "#d67ff8")
             : UIColor(hex: "#bb3ded")
     }
     static let colorIndigoSecondary = UIColor { tc in
@@ -578,7 +578,7 @@ struct DS {
             ? UIColor(hex: "#006dcc")
             : UIColor(hex: "#d1e9ff")
     }
-    static let colorBlugaryTertiary = UIColor { tc in
+    static let colorBluegrayTertiary = UIColor { tc in
         tc.userInterfaceStyle == .dark
             ? UIColor(hex: "#53658d")
             : UIColor(hex: "#dde1ec")
@@ -621,97 +621,97 @@ struct DS {
     static let spacing112: CGFloat = 112
     static let spacing128: CGFloat = 128
     static let spacing160: CGFloat = 160
-    static let typographyDisplayXlargeFontFamily: String = "inter"
+    static let typographyDisplayXlargeFontFamily: String = "Inter"
     static let typographyDisplayXlargeFontSize: CGFloat = 96
     static let typographyDisplayXlargeFontWeight: CGFloat = 700
     static let typographyDisplayXlargeLineHeight: CGFloat = 112
     static let typographyDisplayXlargeLetterSpacing: CGFloat = -0.75
-    static let typographyDisplayLargeFontFamily: String = "inter"
+    static let typographyDisplayLargeFontFamily: String = "Inter"
     static let typographyDisplayLargeFontSize: CGFloat = 64
     static let typographyDisplayLargeFontWeight: CGFloat = 700
     static let typographyDisplayLargeLineHeight: CGFloat = 72
     static let typographyDisplayLargeLetterSpacing: CGFloat = -0.75
-    static let typographyDisplayMediumFontFamily: String = "inter"
+    static let typographyDisplayMediumFontFamily: String = "Inter"
     static let typographyDisplayMediumFontSize: CGFloat = 52
     static let typographyDisplayMediumFontWeight: CGFloat = 700
     static let typographyDisplayMediumLineHeight: CGFloat = 60
     static let typographyDisplayMediumLetterSpacing: CGFloat = -0.75
-    static let typographyDisplaySmallFontFamily: String = "inter"
+    static let typographyDisplaySmallFontFamily: String = "Inter"
     static let typographyDisplaySmallFontSize: CGFloat = 44
     static let typographyDisplaySmallFontWeight: CGFloat = 700
     static let typographyDisplaySmallLineHeight: CGFloat = 52
     static let typographyDisplaySmallLetterSpacing: CGFloat = -0.75
-    static let typographyHeadingXxlargeFontFamily: String = "inter"
+    static let typographyHeadingXxlargeFontFamily: String = "Inter"
     static let typographyHeadingXxlargeFontSize: CGFloat = 40
     static let typographyHeadingXxlargeFontWeight: CGFloat = 700
     static let typographyHeadingXxlargeLineHeight: CGFloat = 48
     static let typographyHeadingXxlargeLetterSpacing: CGFloat = -0.75
-    static let typographyHeadingXlargeFontFamily: String = "inter"
+    static let typographyHeadingXlargeFontFamily: String = "Inter"
     static let typographyHeadingXlargeFontSize: CGFloat = 36
     static let typographyHeadingXlargeFontWeight: CGFloat = 700
     static let typographyHeadingXlargeLineHeight: CGFloat = 44
     static let typographyHeadingXlargeLetterSpacing: CGFloat = -0.75
-    static let typographyHeadingLargeFontFamily: String = "inter"
+    static let typographyHeadingLargeFontFamily: String = "Inter"
     static let typographyHeadingLargeFontSize: CGFloat = 32
     static let typographyHeadingLargeFontWeight: CGFloat = 700
     static let typographyHeadingLargeLineHeight: CGFloat = 40
     static let typographyHeadingLargeLetterSpacing: CGFloat = -0.75
-    static let typographyHeadingMediumFontFamily: String = "inter"
+    static let typographyHeadingMediumFontFamily: String = "Inter"
     static let typographyHeadingMediumFontSize: CGFloat = 28
     static let typographyHeadingMediumFontWeight: CGFloat = 700
     static let typographyHeadingMediumLineHeight: CGFloat = 36
     static let typographyHeadingMediumLetterSpacing: CGFloat = -0.75
-    static let typographyHeadingSmallFontFamily: String = "inter"
+    static let typographyHeadingSmallFontFamily: String = "Inter"
     static let typographyHeadingSmallFontSize: CGFloat = 24
     static let typographyHeadingSmallFontWeight: CGFloat = 700
     static let typographyHeadingSmallLineHeight: CGFloat = 32
     static let typographyHeadingSmallLetterSpacing: CGFloat = -0.75
-    static let typographyHeadingXsmallFontFamily: String = "inter"
+    static let typographyHeadingXsmallFontFamily: String = "Inter"
     static let typographyHeadingXsmallFontSize: CGFloat = 20
     static let typographyHeadingXsmallFontWeight: CGFloat = 700
     static let typographyHeadingXsmallLineHeight: CGFloat = 28
     static let typographyHeadingXsmallLetterSpacing: CGFloat = -0.75
     static let typographyLabelLargeFontSize: CGFloat = 18
-    static let typographyLabelLargeFontFamily: String = "inter"
+    static let typographyLabelLargeFontFamily: String = "Inter"
     static let typographyLabelLargeFontWeight: CGFloat = 500
     static let typographyLabelLargeLineHeight: CGFloat = 24
     static let typographyLabelLargeLetterSpacing: CGFloat = -0.05
-    static let typographyLabelMediumFontFamily: String = "inter"
+    static let typographyLabelMediumFontFamily: String = "Inter"
     static let typographyLabelMediumFontSize: CGFloat = 16
     static let typographyLabelMediumFontWeight: CGFloat = 500
     static let typographyLabelMediumLineHeight: CGFloat = 24
     static let typographyLabelMediumLetterSpacing: CGFloat = -0.05
-    static let typographyLabelSmallFontFamily: String = "inter"
+    static let typographyLabelSmallFontFamily: String = "Inter"
     static let typographyLabelSmallFontSize: CGFloat = 14
     static let typographyLabelSmallFontWeight: CGFloat = 500
     static let typographyLabelSmallLineHeight: CGFloat = 20
     static let typographyLabelSmallLetterSpacing: CGFloat = -0.05
-    static let typographyLabelXsmallFontFamily: String = "inter"
+    static let typographyLabelXsmallFontFamily: String = "Inter"
     static let typographyLabelXsmallFontSize: CGFloat = 12
     static let typographyLabelXsmallFontWeight: CGFloat = 500
     static let typographyLabelXsmallLineHeight: CGFloat = 16
     static let typographyLabelXsmallLetterSpacing: CGFloat = -0.05
-    static let typographyLabelMicroFontFamily: String = "inter"
+    static let typographyLabelMicroFontFamily: String = "Inter"
     static let typographyLabelMicroFontSize: CGFloat = 10
     static let typographyLabelMicroFontWeight: CGFloat = 500
     static let typographyLabelMicroLineHeight: CGFloat = 16
     static let typographyLabelMicroLetterSpacing: CGFloat = -0.05
-    static let typographyBodyLargeFontFamily: String = "inter"
+    static let typographyBodyLargeFontFamily: String = "Inter"
     static let typographyBodyLargeFontSize: CGFloat = 18
     static let typographyBodyLargeFontWeight: CGFloat = 400
     static let typographyBodyLargeLineHeight: CGFloat = 28
     static let typographyBodyLargeLetterSpacing: CGFloat = 0
-    static let typographyBodyMediumFontFamily: String = "inter"
+    static let typographyBodyMediumFontFamily: String = "Inter"
     static let typographyBodyMediumFontSize: CGFloat = 16
     static let typographyBodyMediumFontWeight: CGFloat = 400
     static let typographyBodyMediumLineHeight: CGFloat = 24
     static let typographyBodyMediumLetterSpacing: CGFloat = 0
-    static let typographyBodySmallFontFamily: String = "inter"
+    static let typographyBodySmallFontFamily: String = "Inter"
     static let typographyBodySmallFontSize: CGFloat = 14
     static let typographyBodySmallFontWeight: CGFloat = 400
     static let typographyBodySmallLineHeight: CGFloat = 20
     static let typographyBodySmallLetterSpacing: CGFloat = 0
-    static let typographyBodyXsmallFontFamily: String = "inter"
+    static let typographyBodyXsmallFontFamily: String = "Inter"
     static let typographyBodyXsmallFontSize: CGFloat = 12
     static let typographyBodyXsmallFontWeight: CGFloat = 400
     static let typographyBodyXsmallLineHeight: CGFloat = 20
