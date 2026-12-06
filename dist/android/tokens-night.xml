@@ -28,7 +28,7 @@
     <color name="ds_color_content_inverse_secondary">#454F5E</color>
     <color name="ds_color_content_inverse_tertiary">#647287</color>
     <color name="ds_color_content_error_secondary">#FFFFFF</color>
-    <color name="ds_color_content_error_primary_alt">#F8FAFC</color>
+    <color name="ds_color_content_error_primary_alt">#FFFFFF</color>
     <color name="ds_color_content_warning_secondary">#FFFFFF</color>
     <color name="ds_color_content_warning_primary">#F98824</color>
     <color name="ds_color_content_success_secondary">#FFFFFF</color>
@@ -69,12 +69,12 @@
     <color name="ds_color_error_focus">#29D5293D</color>
     <color name="ds_color_warning_focus">#29EC7004</color>
     <color name="ds_color_success_focus">#29109367</color>
-    <color name="ds_color_secondary_hover">#140A0D14</color>
+    <color name="ds_color_secondary_hover">#14FFFFFF</color>
     <color name="ds_color_fg_focus">#1FFFFFFF</color>
     <color name="ds_color_bg_active">#22282F</color>
     <color name="ds_color_fg_hover">#14FFFFFF</color>
     <color name="ds_color_fg_inverse_hover">#0A0A0D14</color>
-    <color name="ds_color_bg_disabled">#140A0D14</color>
+    <color name="ds_color_bg_disabled">#14FFFFFF</color>
     <color name="ds_color_fg_disabled">#14FFFFFF</color>
     <color name="ds_color_border_disabled">#1FFFFFFF</color>
     <color name="ds_color_content_disabled">#3DFFFFFF</color>

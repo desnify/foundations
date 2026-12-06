@@ -69,7 +69,7 @@
     <color name="ds_color_error_focus">#29D5293D</color>
     <color name="ds_color_warning_focus">#29EC7004</color>
     <color name="ds_color_success_focus">#29109367</color>
-    <color name="ds_color_secondary_hover">#000A0D14</color>
+    <color name="ds_color_secondary_hover">#0A0A0D14</color>
     <color name="ds_color_fg_focus">#1F0A0D14</color>
     <color name="ds_color_bg_active">#F1F5F9</color>
     <color name="ds_color_fg_hover">#0A0A0D14</color>

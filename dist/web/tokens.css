@@ -68,7 +68,7 @@
   --ds-color-error-focus: #d5293d29;
   --ds-color-warning-focus: #ec700429;
   --ds-color-success-focus: #10936729;
-  --ds-color-secondary-hover: #0a0d1400;
+  --ds-color-secondary-hover: #0a0d140a;
   --ds-color-fg-focus: #0a0d141f;
   --ds-color-bg-active: #f1f5f9;
   --ds-color-fg-hover: #0a0d140a;
@@ -307,7 +307,7 @@
   --ds-color-content-inverse-secondary: #454f5e;
   --ds-color-content-inverse-tertiary: #647287;
   --ds-color-content-error-secondary: #ffffff;
-  --ds-color-content-error-primary-alt: #f8fafc;
+  --ds-color-content-error-primary-alt: #ffffff;
   --ds-color-content-warning-secondary: #ffffff;
   --ds-color-content-warning-primary: #f98824;
   --ds-color-content-success-secondary: #ffffff;
@@ -348,12 +348,12 @@
   --ds-color-error-focus: #d5293d29;
   --ds-color-warning-focus: #ec700429;
   --ds-color-success-focus: #10936729;
-  --ds-color-secondary-hover: #0a0d1414;
+  --ds-color-secondary-hover: #ffffff14;
   --ds-color-fg-focus: #ffffff1f;
   --ds-color-bg-active: #22282f;
   --ds-color-fg-hover: #ffffff14;
   --ds-color-fg-inverse-hover: #0a0d140a;
-  --ds-color-bg-disabled: #0a0d1414;
+  --ds-color-bg-disabled: #ffffff14;
   --ds-color-fg-disabled: #ffffff14;
   --ds-color-border-disabled: #ffffff1f;
   --ds-color-content-disabled: #ffffff3d;

@@ -295,7 +295,7 @@
         "$type": "color"
       },
       "--ds-color-secondary-hover": {
-        "$value": "{Alpha Colors.Black.black-0}",
+        "$value": "{Alpha Colors.Black.black-04}",
         "$type": "color"
       },
       "--ds-color-fg-focus": {
@@ -609,7 +609,7 @@
         "$type": "color"
       },
       "--ds-color-content-error-primary-alt": {
-        "$value": "{Colors.neutral.neutral-050}",
+        "$value": "{Colors.base.white}",
         "$type": "color"
       },
       "--ds-color-content-warning-secondary": {
@@ -783,7 +783,7 @@
         "$type": "color"
       },
       "--ds-color-secondary-hover": {
-        "$value": "{Alpha Colors.Black.black-08}",
+        "$value": "{Alpha Colors.White.white-08}",
         "$type": "color"
       },
       "--ds-color-fg-focus": {
@@ -803,7 +803,7 @@
         "$type": "color"
       },
       "--ds-color-bg-disabled": {
-        "$value": "{Alpha Colors.Black.black-08}",
+        "$value": "{Alpha Colors.White.white-08}",
         "$type": "color"
       },
       "--ds-color-fg-disabled": {

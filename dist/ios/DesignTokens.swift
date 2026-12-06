@@ -155,7 +155,7 @@ struct DS {
     }
     static let colorContentErrorPrimaryAlt = UIColor { tc in
         tc.userInterfaceStyle == .dark
-            ? UIColor(hex: "#f8fafc")
+            ? UIColor(hex: "#ffffff")
             : UIColor(hex: "#d5293d")
     }
     static let colorContentWarningSecondary = UIColor { tc in
@@ -360,8 +360,8 @@ struct DS {
     }
     static let colorSecondaryHover = UIColor { tc in
         tc.userInterfaceStyle == .dark
-            ? UIColor(hex: "#0a0d1414")
-            : UIColor(hex: "#0a0d1400")
+            ? UIColor(hex: "#ffffff14")
+            : UIColor(hex: "#0a0d140a")
     }
     static let colorFgFocus = UIColor { tc in
         tc.userInterfaceStyle == .dark
@@ -385,7 +385,7 @@ struct DS {
     }
     static let colorBgDisabled = UIColor { tc in
         tc.userInterfaceStyle == .dark
-            ? UIColor(hex: "#0a0d1414")
+            ? UIColor(hex: "#ffffff14")
             : UIColor(hex: "#0a0d140a")
     }
     static let colorFgDisabled = UIColor { tc in
