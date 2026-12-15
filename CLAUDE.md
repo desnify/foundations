@@ -12,9 +12,9 @@ Working context for Claude sessions on this repo. Not shipped to npm (`package.j
 
 _Update this section at each milestone._
 
-- **Published on npm:** 1.1.0 (2026-12-15).
+- **Published:** 1.1.0 on npm and as a GitHub release, tag `v1.1.0` (2026-12-15).
 - **Repo and Figma are in sync** (checked 2026-12-15, every variable in all 12 collections).
-- **1.1.0, published:** the "Foundations v2 token list" (Pir, 11 Dec 2026), all done in Figma and synced to the repo, shipped together with token fixes, including the `blugary-tertiary` → `bluegray-tertiary` rename. Still to do: tag `v1.1.0` and create the GitHub release.
+- **1.1.0, published:** the "Foundations v2 token list" (Pir, 11 Dec 2026), all done in Figma and synced to the repo, shipped together with token fixes, including the `blugary-tertiary` → `bluegray-tertiary` rename.
   1. Opacity: primitives `Opacity/opacity-0, 04 … 80, 100` (stored 0–100 in Figma, output as 0–1), plus `--ds-opacity-0` … `--ds-opacity-100` (10 tokens). Disabled components use `--ds-opacity-40`. The four disabled colour tokens (`--ds-color-bg-disabled`, `fg-disabled`, `border-disabled`, `content-disabled`, light and dark) are **deprecated** in 1.1.0 (description note, hidden from publishing in Figma) and get removed in 2.0.0.
   2. Border and icon stroke: icon strokes live in the Border group (not a separate group as the PDF proposed). Added `Border/border-125` = 1.25 and `Border/border-15` = 1.5 → `--ds-border-width-125`, `--ds-border-width-15`. Icon stroke 2 reuses `--ds-border-width-2`. Border names drop the decimal point (`05` = 0.5, `15` = 1.5, `125` = 1.25).
   3. Breakpoints: `--ds-breakpoint-xsmall` 0, `small` 480, `medium` 768, `large` 1024, `xlarge` 1440, from primitives `Breakpoint/breakpoint-*`.
