@@ -114,10 +114,11 @@ CSS variables don't work inside media queries, so breakpoints also ship as Sass 
 }
 ```
 
-**iOS** — drop `DesignTokens.swift` from `node_modules/@desnify/foundations/dist/ios/` into your Xcode project, then the `DS` struct is available anywhere in your app:
+**iOS** — drop `DesignTokens.swift` from `node_modules/@desnify/foundations/dist/ios/` into your Xcode project, then the `DS` struct is available anywhere in your app, with no import needed:
 
 ```swift
-import DesignTokens
+view.backgroundColor = DS.colorFgBrandPrimary
+view.layer.cornerRadius = DS.cornerRadius12
 ```
 
 **Android** — copy `tokens.xml` and `tokens-night.xml` from `node_modules/@desnify/foundations/dist/android/` into your project's `res/values/` and `res/values-night/` folders respectively. No import needed — Android automatically picks up resources placed in `res/`.
