@@ -28,6 +28,8 @@ A multi-layered token system and practical guidelines that bring structure, clar
 
 🧭 Layout Grids — Flexible grids and breakpoints that help maintain visual order across screens, ensuring alignment, rhythm, and structure for pages, cards, and components.
 
+🌫️ Effects & Opacity — Shadows, focus rings, background blurs, and an opacity scale that give surfaces depth and keep states like focus and disabled consistent.
+
 🧩 Icons & Assets — 1,500+ icons from [Iconoir.com](https://iconoir.com/) along with a well-curated library of design assets that empowers you to build faster without searching elsewhere.
 
 ⚡ Interaction & Motion — A unified interaction framework defining animation types, curves, and durations. Covers core patterns like hover, press, dialog, sheet, snackbar, and page transitions. Adds life to interactions without overwhelming the experience.
@@ -72,7 +74,7 @@ One source of truth, built out into ready-to-use formats for every platform:
 Desnify Foundations is available both as a Figma Community file and as an installable npm package — pick whichever fits your workflow, or use both together to keep design and code in sync.
 
 **For designers — Figma**
-Explore the full token system directly in Figma — colors, typography, spacing, border, and corner radius — and start building your design system today. The Figma file mirrors the exact same tokens shipped in the npm package, so anything you see in Figma maps 1:1 to what developers consume in code.
+Explore the full token system directly in Figma — colors, typography, spacing, border, corner radius, opacity, breakpoints, motion, and effects — and start building your design system today. The Figma file mirrors the exact same tokens shipped in the npm package, so anything you see in Figma maps 1:1 to what developers consume in code.
 
 [→ Get Desnify Foundations on Figma Community](https://www.figma.com/community/file/1560015998969232882)
 
@@ -87,6 +89,29 @@ npm install @desnify/foundations
 
 ```css
 @import '@desnify/foundations/dist/web/tokens.css';
+```
+
+Then use the tokens anywhere in your CSS:
+
+```css
+.card {
+  box-shadow: var(--ds-shadow-medium);
+  transition: box-shadow var(--ds-motion-duration-150) var(--ds-motion-easing-out);
+}
+
+.card:focus-visible {
+  box-shadow: var(--ds-focus-ring) var(--ds-color-brand-focus);
+}
+```
+
+CSS variables don't work inside media queries, so breakpoints also ship as Sass variables:
+
+```scss
+@use '@desnify/foundations/dist/web/breakpoints' as ds;
+
+@media (min-width: ds.$ds-breakpoint-medium) {
+  /* … */
+}
 ```
 
 **iOS** — drop `DesignTokens.swift` from `node_modules/@desnify/foundations/dist/ios/` into your Xcode project, then the `DS` struct is available anywhere in your app:
@@ -105,6 +130,10 @@ import DesignTokens
 - Platform-specific builds live in [`/dist`](./dist) — `dist/web`, `dist/ios`, `dist/android`
 - The build pipeline is powered by [Style Dictionary](https://styledictionary.com/), transforming one source of truth into every platform automatically
 
+**What's new**
+
+See the [changelog](./CHANGELOG.md) for every change, or the [releases page](https://github.com/desnify/foundations/releases) for the highlights of each version.
+
 ⭐ If you find this useful, consider starring the repo — it helps more designers and developers discover Desnify, and lets you know the moment new releases drop.
 
 
@@ -117,6 +146,7 @@ import DesignTokens
 - [x] Figma Design & Github Sync 
 - [x] Cross-platform support - Web, Android, and iOS
 - [x] npm package (npm install @desnify/foundations)
+- [x] Opacity, breakpoint, motion, and effects tokens
 - [ ] AI-native context (.claude / .cursor support)
 
 
