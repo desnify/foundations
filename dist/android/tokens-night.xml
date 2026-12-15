@@ -74,9 +74,13 @@
     <color name="ds_color_bg_active">#22282F</color>
     <color name="ds_color_fg_hover">#14FFFFFF</color>
     <color name="ds_color_fg_inverse_hover">#0A0A0D14</color>
+    <!-- Deprecated: Use ds_opacity_40 on the disabled state instead. -->
     <color name="ds_color_bg_disabled">#14FFFFFF</color>
+    <!-- Deprecated: Use ds_opacity_40 on the disabled state instead. -->
     <color name="ds_color_fg_disabled">#14FFFFFF</color>
+    <!-- Deprecated: Use ds_opacity_40 on the disabled state instead. -->
     <color name="ds_color_border_disabled">#1FFFFFFF</color>
+    <!-- Deprecated: Use ds_opacity_40 on the disabled state instead. -->
     <color name="ds_color_content_disabled">#3DFFFFFF</color>
     <color name="ds_color_rose_primary">#E6607F</color>
     <color name="ds_color_rose_secondary">#77102E</color>

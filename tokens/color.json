@@ -316,19 +316,23 @@
       },
       "--ds-color-bg-disabled": {
         "$value": "{Alpha Colors.Black.black-04}",
-        "$type": "color"
+        "$type": "color",
+        "$deprecated": "Use --ds-opacity-40 on the disabled state instead."
       },
       "--ds-color-fg-disabled": {
         "$value": "{Alpha Colors.Black.black-04}",
-        "$type": "color"
+        "$type": "color",
+        "$deprecated": "Use --ds-opacity-40 on the disabled state instead."
       },
       "--ds-color-border-disabled": {
         "$value": "{Alpha Colors.Black.black-12}",
-        "$type": "color"
+        "$type": "color",
+        "$deprecated": "Use --ds-opacity-40 on the disabled state instead."
       },
       "--ds-color-content-disabled": {
         "$value": "{Alpha Colors.Black.black-24}",
-        "$type": "color"
+        "$type": "color",
+        "$deprecated": "Use --ds-opacity-40 on the disabled state instead."
       }
     },
     "Secondary": {
@@ -804,19 +808,23 @@
       },
       "--ds-color-bg-disabled": {
         "$value": "{Alpha Colors.White.white-08}",
-        "$type": "color"
+        "$type": "color",
+        "$deprecated": "Use --ds-opacity-40 on the disabled state instead."
       },
       "--ds-color-fg-disabled": {
         "$value": "{Alpha Colors.White.white-08}",
-        "$type": "color"
+        "$type": "color",
+        "$deprecated": "Use --ds-opacity-40 on the disabled state instead."
       },
       "--ds-color-border-disabled": {
         "$value": "{Alpha Colors.White.white-12}",
-        "$type": "color"
+        "$type": "color",
+        "$deprecated": "Use --ds-opacity-40 on the disabled state instead."
       },
       "--ds-color-content-disabled": {
         "$value": "{Alpha Colors.White.white-24}",
-        "$type": "color"
+        "$type": "color",
+        "$deprecated": "Use --ds-opacity-40 on the disabled state instead."
       }
     },
     "Secondary": {

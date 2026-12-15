@@ -1,9 +1,5 @@
 {
   "Display": {
-    "--ds-typography-display-xlarge": {
-      "$value": "display-xlarge",
-      "$type": "string"
-    },
     "--ds-typography-display-xlarge-font-family": {
       "$value": "{Typography.Family.font-family-base}",
       "$type": "string"
@@ -23,10 +19,6 @@
     "--ds-typography-display-xlarge-letter-spacing": {
       "$value": "{Typography.Letter Spacing.letter-spacing-075}",
       "$type": "number"
-    },
-    "--ds-typography-display-large": {
-      "$value": "display-large",
-      "$type": "string"
     },
     "--ds-typography-display-large-font-family": {
       "$value": "{Typography.Family.font-family-base}",
@@ -48,10 +40,6 @@
       "$value": "{Typography.Letter Spacing.letter-spacing-075}",
       "$type": "number"
     },
-    "--ds-typography-display-medium": {
-      "$value": "display-medium",
-      "$type": "string"
-    },
     "--ds-typography-display-medium-font-family": {
       "$value": "{Typography.Family.font-family-base}",
       "$type": "string"
@@ -71,10 +59,6 @@
     "--ds-typography-display-medium-letter-spacing": {
       "$value": "{Typography.Letter Spacing.letter-spacing-075}",
       "$type": "number"
-    },
-    "--ds-typography-display-small": {
-      "$value": "display-small",
-      "$type": "string"
     },
     "--ds-typography-display-small-font-family": {
       "$value": "{Typography.Family.font-family-base}",
@@ -98,10 +82,6 @@
     }
   },
   "Heading": {
-    "--ds-typography-heading-xxlarge": {
-      "$value": "heading-xxlarge",
-      "$type": "string"
-    },
     "--ds-typography-heading-xxlarge-font-family": {
       "$value": "{Typography.Family.font-family-base}",
       "$type": "string"
@@ -121,10 +101,6 @@
     "--ds-typography-heading-xxlarge-letter-spacing": {
       "$value": "{Typography.Letter Spacing.letter-spacing-075}",
       "$type": "number"
-    },
-    "--ds-typography-heading-xlarge": {
-      "$value": "heading-xlarge",
-      "$type": "string"
     },
     "--ds-typography-heading-xlarge-font-family": {
       "$value": "{Typography.Family.font-family-base}",
@@ -146,10 +122,6 @@
       "$value": "{Typography.Letter Spacing.letter-spacing-075}",
       "$type": "number"
     },
-    "--ds-typography-heading-large": {
-      "$value": "heading-large",
-      "$type": "string"
-    },
     "--ds-typography-heading-large-font-family": {
       "$value": "{Typography.Family.font-family-base}",
       "$type": "string"
@@ -169,10 +141,6 @@
     "--ds-typography-heading-large-letter-spacing": {
       "$value": "{Typography.Letter Spacing.letter-spacing-075}",
       "$type": "number"
-    },
-    "--ds-typography-heading-medium": {
-      "$value": "heading-medium",
-      "$type": "string"
     },
     "--ds-typography-heading-medium-font-family": {
       "$value": "{Typography.Family.font-family-base}",
@@ -194,10 +162,6 @@
       "$value": "{Typography.Letter Spacing.letter-spacing-075}",
       "$type": "number"
     },
-    "--ds-typography-heading-small": {
-      "$value": "heading-small",
-      "$type": "string"
-    },
     "--ds-typography-heading-small-font-family": {
       "$value": "{Typography.Family.font-family-base}",
       "$type": "string"
@@ -217,10 +181,6 @@
     "--ds-typography-heading-small-letter-spacing": {
       "$value": "{Typography.Letter Spacing.letter-spacing-075}",
       "$type": "number"
-    },
-    "--ds-typography-heading-xsmall": {
-      "$value": "heading-xsmall",
-      "$type": "string"
     },
     "--ds-typography-heading-xsmall-font-family": {
       "$value": "{Typography.Family.font-family-base}",
@@ -244,10 +204,6 @@
     }
   },
   "Label": {
-    "--ds-typography-label-large": {
-      "$value": "label-large",
-      "$type": "string"
-    },
     "--ds-typography-label-large-font-size": {
       "$value": "{Typography.Font Size.font-size-18}",
       "$type": "number"
@@ -267,10 +223,6 @@
     "--ds-typography-label-large-letter-spacing": {
       "$value": "{Typography.Letter Spacing.letter-spacing-005}",
       "$type": "number"
-    },
-    "--ds-typography-label-medium": {
-      "$value": "label-medium",
-      "$type": "string"
     },
     "--ds-typography-label-medium-font-family": {
       "$value": "{Typography.Family.font-family-base}",
@@ -292,10 +244,6 @@
       "$value": "{Typography.Letter Spacing.letter-spacing-005}",
       "$type": "number"
     },
-    "--ds-typography-label-small": {
-      "$value": "label-small",
-      "$type": "string"
-    },
     "--ds-typography-label-small-font-family": {
       "$value": "{Typography.Family.font-family-base}",
       "$type": "string"
@@ -316,10 +264,6 @@
       "$value": "{Typography.Letter Spacing.letter-spacing-005}",
       "$type": "number"
     },
-    "--ds-typography-label-xsmall": {
-      "$value": "label-xsmall",
-      "$type": "string"
-    },
     "--ds-typography-label-xsmall-font-family": {
       "$value": "{Typography.Family.font-family-base}",
       "$type": "string"
@@ -339,10 +283,6 @@
     "--ds-typography-label-xsmall-letter-spacing": {
       "$value": "{Typography.Letter Spacing.letter-spacing-005}",
       "$type": "number"
-    },
-    "--ds-typography-label-micro": {
-      "$value": "label-micro",
-      "$type": "string"
     },
     "--ds-typography-label-micro-font-family": {
       "$value": "{Typography.Family.font-family-base}",
@@ -366,10 +306,6 @@
     }
   },
   "Body": {
-    "--ds-typography-body-large": {
-      "$value": "body-large",
-      "$type": "string"
-    },
     "--ds-typography-body-large-font-family": {
       "$value": "{Typography.Family.font-family-base}",
       "$type": "string"
@@ -389,10 +325,6 @@
     "--ds-typography-body-large-letter-spacing": {
       "$value": "{Typography.Letter Spacing.letter-spacing-0}",
       "$type": "number"
-    },
-    "--ds-typography-body-medium": {
-      "$value": "body-medium",
-      "$type": "string"
     },
     "--ds-typography-body-medium-font-family": {
       "$value": "{Typography.Family.font-family-base}",
@@ -414,10 +346,6 @@
       "$value": "{Typography.Letter Spacing.letter-spacing-0}",
       "$type": "number"
     },
-    "--ds-typography-body-small": {
-      "$value": "body-small",
-      "$type": "string"
-    },
     "--ds-typography-body-small-font-family": {
       "$value": "{Typography.Family.font-family-base}",
       "$type": "string"
@@ -437,10 +365,6 @@
     "--ds-typography-body-small-letter-spacing": {
       "$value": "{Typography.Letter Spacing.letter-spacing-0}",
       "$type": "number"
-    },
-    "--ds-typography-body-xsmall": {
-      "$value": "body-xsmall",
-      "$type": "string"
     },
     "--ds-typography-body-xsmall-font-family": {
       "$value": "{Typography.Family.font-family-base}",

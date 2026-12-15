@@ -7,15 +7,6 @@ function getDsSegment(token) {
   return token.path.find((p) => typeof p === 'string' && p.startsWith('--ds-')) ?? null;
 }
 
-// Typography "label" tokens like --ds-typography-display-xlarge: "display-xlarge"
-// are internal Figma names with no CSS meaning. Exclude everything except -font-family.
-function isTypographyLabel(token, usesDtcg) {
-  const type = usesDtcg ? token.$type : token.type;
-  if (type !== 'string') return false;
-  const seg = getDsSegment(token);
-  return seg !== null && !seg.endsWith('-font-family');
-}
-
 function getVal(token, usesDtcg) {
   return usesDtcg ? token.$value : token.value;
 }
@@ -24,9 +15,38 @@ function getType(token, usesDtcg) {
   return usesDtcg ? token.$type : token.type;
 }
 
-// Numeric tokens get px — except font-weight, which is always unitless in CSS.
+function isOpacity(seg) {
+  return seg.startsWith('--ds-opacity-');
+}
+
+// Opacity is stored as 0–100 to match Figma; every platform expects 0–1.
+function toUnitOpacity(val) {
+  return val / 100;
+}
+
+// cubicBezier tokens hold [x1, y1, x2, y2].
+function toCubicBezier(val) {
+  return `cubic-bezier(${val.join(', ')})`;
+}
+
+// Deprecation note with token names rewritten for the target platform.
+function getDeprecation(token, toName = (name) => name) {
+  const note = token.$deprecated;
+  return note ? note.replace(/--ds-[a-z0-9-]+/g, toName) : null;
+}
+
+function toSwiftName(seg) {
+  return seg.slice('--ds-'.length).replace(/-([a-z0-9])/g, (_, c) => c.toUpperCase());
+}
+
+function toAndroidName(seg) {
+  return seg.slice(2).replace(/-/g, '_');
+}
+
+// Numeric tokens get px — except font-weight and opacity, which are unitless in CSS.
 function toPx(val, seg = '') {
   if (typeof val !== 'number') return val;
+  if (isOpacity(seg)) return String(toUnitOpacity(val));
   if (seg.includes('-font-weight')) return String(val);
   return `${val}px`;
 }
@@ -46,12 +66,51 @@ function isSource(token) {
 
 // ─── CSS FORMAT ──────────────────────────────────────────────────────────────
 
+function toCssValue(token, usesDtcg) {
+  const type = getType(token, usesDtcg);
+  const val = getVal(token, usesDtcg);
+  if (type === 'duration') return `${val.value}${val.unit}`;
+  if (type === 'cubicBezier') return toCubicBezier(val);
+  if (type === 'color' || type === 'string') return val;
+  return toPx(val, getDsSegment(token) ?? '');
+}
+
+// Join the per-field shadow and focus-ring tokens into ready-to-use values:
+//   --ds-shadow-small: 0 2px 4px 0 <color>, 0 4px 8px -2px <color>;
+//   --ds-focus-ring: 0 0 0 4px;   (add a --ds-color-*-focus color when using it)
+// The layer without a number is the top one, and CSS lists the top shadow first.
+function buildJoinedShadows(tokens, usesDtcg) {
+  const shadows = new Map(); // name → layer number → { x, y, blur, spread, color }
+  for (const token of tokens) {
+    const match = getDsSegment(token)?.match(
+      /^(--ds-shadow-[a-z]+|--ds-focus-ring)(?:-(\d+))?-(x|y|blur|spread|color)$/,
+    );
+    if (!match) continue;
+    const [, name, layer = '1', field] = match;
+    if (!shadows.has(name)) shadows.set(name, new Map());
+    const layers = shadows.get(name);
+    if (!layers.has(Number(layer))) layers.set(Number(layer), {});
+    layers.get(Number(layer))[field] = toCssValue(token, usesDtcg);
+  }
+
+  return [...shadows].map(([name, layers]) => {
+    const value = [...layers]
+      .sort(([a], [b]) => a - b)
+      .map(([, l]) =>
+        [l.x, l.y, l.blur, l.spread, l.color]
+          .filter((v) => v !== undefined)
+          .map((v) => (v === '0px' ? '0' : v))
+          .join(' '),
+      )
+      .join(', ');
+    return `  ${name}: ${value};`;
+  });
+}
+
 function buildCssFormat({ dictionary, options }) {
   const usesDtcg = options.usesDtcg ?? false;
 
-  const tokens = dictionary.allTokens.filter(
-    (t) => isSource(t) && !isTypographyLabel(t, usesDtcg),
-  );
+  const tokens = dictionary.allTokens.filter(isSource);
 
   // color.json tokens sit under a Light / Dark wrapper group.
   // Everything else (spacing, typography, etc.) sits at the top level.
@@ -59,11 +118,8 @@ function buildCssFormat({ dictionary, options }) {
   const darkTokens = tokens.filter((t) => t.path[0] === 'Dark');
 
   const toLine = (t) => {
-    const type = getType(t, usesDtcg);
-    const val = getVal(t, usesDtcg);
-    const seg = getDsSegment(t) ?? '';
-    const css = type === 'color' || type === 'string' ? val : toPx(val, seg);
-    return `  --${t.name}: ${css};`;
+    const note = getDeprecation(t);
+    return `  --${t.name}: ${toCssValue(t, usesDtcg)};${note ? ` /* @deprecated ${note} */` : ''}`;
   };
 
   return [
@@ -71,6 +127,9 @@ function buildCssFormat({ dictionary, options }) {
     '',
     ':root {',
     rootTokens.map(toLine).join('\n'),
+    '',
+    '  /* Joined values, ready for box-shadow */',
+    ...buildJoinedShadows(rootTokens, usesDtcg),
     '}',
     '',
     '[data-theme="dark"] {',
@@ -80,14 +139,27 @@ function buildCssFormat({ dictionary, options }) {
   ].join('\n');
 }
 
+// ─── SCSS BREAKPOINTS ────────────────────────────────────────────────────────
+
+// CSS variables don't work inside media queries, so breakpoints also ship as SCSS.
+function buildScssBreakpoints({ dictionary, options }) {
+  const usesDtcg = options.usesDtcg ?? false;
+  return [
+    '// Desnify Foundations — generated by Style Dictionary. DO NOT EDIT.',
+    '// Usage: @media (min-width: $ds-breakpoint-medium) { … }',
+    ...dictionary.allTokens
+      .filter((t) => isSource(t) && getDsSegment(t)?.startsWith('--ds-breakpoint-'))
+      .map((t) => `$${t.name}: ${toCssValue(t, usesDtcg)};`),
+    '',
+  ].join('\n');
+}
+
 // ─── SWIFT FORMAT ────────────────────────────────────────────────────────────
 
 function buildSwiftFormat({ dictionary, options }) {
   const usesDtcg = options.usesDtcg ?? false;
 
-  const tokens = dictionary.allTokens.filter(
-    (t) => isSource(t) && !isTypographyLabel(t, usesDtcg),
-  );
+  const tokens = dictionary.allTokens.filter(isSource);
 
   // Pair Light and Dark color tokens by their transformed name so we can
   // emit a single UIColor(dynamicProvider:) constant per semantic color.
@@ -109,6 +181,8 @@ function buildSwiftFormat({ dictionary, options }) {
   for (const [name, { light, dark }] of Object.entries(colorPairs)) {
     const lv = light ? getVal(light, usesDtcg) : null;
     const dv = dark ? getVal(dark, usesDtcg) : null;
+    const note = getDeprecation(light ?? dark, (n) => `DS.${toSwiftName(n)}`);
+    if (note) lines.push(`    @available(*, deprecated, message: "${note}")`);
     if (lv && dv) {
       lines.push(
         `    static let ${name} = UIColor { tc in`,
@@ -127,6 +201,16 @@ function buildSwiftFormat({ dictionary, options }) {
     const val = getVal(token, usesDtcg);
     if (type === 'string') {
       lines.push(`    static let ${token.name}: String = "${val}"`);
+    } else if (type === 'duration') {
+      // Stored in ms; iOS animation APIs take seconds.
+      lines.push(`    static let ${token.name}: TimeInterval = ${val.value / 1000}`);
+    } else if (type === 'cubicBezier') {
+      // Computed, because Swift 6 rejects a stored static of this non-Sendable type.
+      lines.push(
+        `    static var ${token.name}: CAMediaTimingFunction { CAMediaTimingFunction(controlPoints: ${val.join(', ')}) }`,
+      );
+    } else if (isOpacity(getDsSegment(token) ?? '')) {
+      lines.push(`    static let ${token.name}: CGFloat = ${toUnitOpacity(val)}`);
     } else if (typeof val === 'number') {
       // px → pt is 1:1 for @1x / standard design exports.
       lines.push(`    static let ${token.name}: CGFloat = ${val}`);
@@ -137,16 +221,16 @@ function buildSwiftFormat({ dictionary, options }) {
     '// Desnify Foundations — generated by Style Dictionary. DO NOT EDIT.',
     'import UIKit',
     '',
-    '// Hex string → UIColor. Supports #RGB, #RRGGBB, #RRGGBBAA.',
+    '// Hex string → UIColor. Supports #RRGGBB and #RRGGBBAA.',
     'private extension UIColor {',
     '    convenience init(hex string: String) {',
-    '        var hex = string.trimmingCharacters(in: CharacterSet.alphanumerics.inverted)',
+    '        let hex = string.trimmingCharacters(in: CharacterSet.alphanumerics.inverted)',
     '        var int: UInt64 = 0',
     '        Scanner(string: hex).scanHexInt64(&int)',
     '        let a, r, g, b: UInt64',
     '        switch hex.count {',
     '        case 6:  (a, r, g, b) = (255, int >> 16, int >> 8 & 0xFF, int & 0xFF)',
-    '        case 8:  (a, r, g, b) = (int >> 24, int >> 16 & 0xFF, int >> 8 & 0xFF, int & 0xFF)',
+    '        case 8:  (r, g, b, a) = (int >> 24, int >> 16 & 0xFF, int >> 8 & 0xFF, int & 0xFF)',
     '        default: (a, r, g, b) = (255, 0, 0, 0)',
     '        }',
     '        self.init(',
@@ -174,7 +258,6 @@ function buildAndroidXmlFormat(mode) {
 
     const tokens = dictionary.allTokens.filter((t) => {
       if (!isSource(t)) return false;
-      if (isTypographyLabel(t, usesDtcg)) return false;
       return isNight ? t.path[0] === 'Dark' : t.path[0] !== 'Dark';
     });
 
@@ -184,7 +267,7 @@ function buildAndroidXmlFormat(mode) {
 
     const colorLines = [];
     const dimenLines = [];
-    const floatLines = []; // em letter-spacing values — <item format="float">
+    const floatLines = []; // em letter-spacing and opacity — <item format="float">
     const intLines = [];
     const strLines = [];
 
@@ -194,9 +277,24 @@ function buildAndroidXmlFormat(mode) {
       const seg = getDsSegment(token) ?? '';
 
       if (type === 'color') {
+        const note = getDeprecation(token, toAndroidName);
+        if (note) colorLines.push(`    <!-- Deprecated: ${note} -->`);
         colorLines.push(`    <color name="${token.name}">${toAndroidColor(val)}</color>`);
+      } else if (type === 'duration') {
+        // Android animation APIs take whole milliseconds.
+        intLines.push(`    <integer name="${token.name}">${val.value}</integer>`);
+      } else if (type === 'cubicBezier') {
+        // XML values can't hold an interpolator, so the curve ships as a string.
+        strLines.push(
+          `    <string name="${token.name}" translatable="false">${toCubicBezier(val)}</string>`,
+        );
       } else if (type === 'number' && typeof val === 'number') {
-        if (seg.includes('-font-weight')) {
+        if (isOpacity(seg)) {
+          // Opacity is a unitless float, like letter-spacing.
+          floatLines.push(
+            `    <item name="${token.name}" format="float" type="dimen">${toUnitOpacity(val)}</item>`,
+          );
+        } else if (seg.includes('-font-weight')) {
           // Font weight is dimensionless — use <integer>.
           intLines.push(`    <integer name="${token.name}">${val}</integer>`);
         } else if (seg.includes('-letter-spacing')) {
@@ -216,7 +314,7 @@ function buildAndroidXmlFormat(mode) {
           // Font sizes scale with user accessibility settings.
           dimenLines.push(`    <dimen name="${token.name}">${val}sp</dimen>`);
         } else {
-          // Spacing, sizing, corner radius, border width, line-height.
+          // Spacing, sizing, corner radius, border width, line-height, breakpoints, effects.
           dimenLines.push(`    <dimen name="${token.name}">${val}dp</dimen>`);
         }
       } else if (type === 'string' && typeof val === 'string') {
@@ -260,6 +358,10 @@ const sd = new StyleDictionary({
     'tokens/corner-radius.json',
     'tokens/width.json',
     'tokens/height.json',
+    'tokens/opacity.json',
+    'tokens/breakpoint.json',
+    'tokens/motion.json',
+    'tokens/effects.json',
   ],
 
   hooks: {
@@ -300,6 +402,7 @@ const sd = new StyleDictionary({
 
     formats: {
       'css/ds-tokens': buildCssFormat,
+      'scss/ds-breakpoints': buildScssBreakpoints,
       'swift/ds-tokens': buildSwiftFormat,
       'android/ds-tokens': buildAndroidXmlFormat('light'),
       'android/ds-tokens-night': buildAndroidXmlFormat('night'),
@@ -314,6 +417,10 @@ const sd = new StyleDictionary({
         {
           destination: 'tokens.css',
           format: 'css/ds-tokens',
+        },
+        {
+          destination: 'breakpoints.scss',
+          format: 'scss/ds-breakpoints',
         },
       ],
     },

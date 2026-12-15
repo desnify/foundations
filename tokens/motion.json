@@ -1,0 +1,38 @@
+{
+  "--ds-motion-duration-0": {
+    "$value": "{Motion.duration-0}",
+    "$type": "duration"
+  },
+  "--ds-motion-duration-150": {
+    "$value": "{Motion.duration-150}",
+    "$type": "duration"
+  },
+  "--ds-motion-duration-300": {
+    "$value": "{Motion.duration-300}",
+    "$type": "duration"
+  },
+  "--ds-motion-duration-500": {
+    "$value": "{Motion.duration-500}",
+    "$type": "duration"
+  },
+  "--ds-motion-duration-1000": {
+    "$value": "{Motion.duration-1000}",
+    "$type": "duration"
+  },
+  "--ds-motion-easing-linear": {
+    "$value": "{Motion.easing-linear}",
+    "$type": "cubicBezier"
+  },
+  "--ds-motion-easing-in": {
+    "$value": "{Motion.easing-in}",
+    "$type": "cubicBezier"
+  },
+  "--ds-motion-easing-out": {
+    "$value": "{Motion.easing-out}",
+    "$type": "cubicBezier"
+  },
+  "--ds-motion-easing-in-out": {
+    "$value": "{Motion.easing-in-out}",
+    "$type": "cubicBezier"
+  }
+}

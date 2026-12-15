@@ -74,9 +74,13 @@
     <color name="ds_color_bg_active">#F1F5F9</color>
     <color name="ds_color_fg_hover">#0A0A0D14</color>
     <color name="ds_color_fg_inverse_hover">#14FFFFFF</color>
+    <!-- Deprecated: Use ds_opacity_40 on the disabled state instead. -->
     <color name="ds_color_bg_disabled">#0A0A0D14</color>
+    <!-- Deprecated: Use ds_opacity_40 on the disabled state instead. -->
     <color name="ds_color_fg_disabled">#0A0A0D14</color>
+    <!-- Deprecated: Use ds_opacity_40 on the disabled state instead. -->
     <color name="ds_color_border_disabled">#1F0A0D14</color>
+    <!-- Deprecated: Use ds_opacity_40 on the disabled state instead. -->
     <color name="ds_color_content_disabled">#3D0A0D14</color>
     <color name="ds_color_rose_primary">#E24468</color>
     <color name="ds_color_rose_secondary">#FBE4EB</color>
@@ -118,6 +122,14 @@
     <color name="ds_color_indigo_tertiary">#F1D3FD</color>
     <color name="ds_color_pink_tertiary">#FFD1EF</color>
     <color name="ds_color_rose_tertiary">#F8CED9</color>
+    <color name="ds_shadow_xsmall_color">#0A0A0D14</color>
+    <color name="ds_shadow_small_color">#0A0A0D14</color>
+    <color name="ds_shadow_small_2_color">#140A0D14</color>
+    <color name="ds_shadow_medium_color">#0A0A0D14</color>
+    <color name="ds_shadow_medium_2_color">#1F0A0D14</color>
+    <color name="ds_shadow_large_color">#0A0A0D14</color>
+    <color name="ds_shadow_large_2_color">#290A0D14</color>
+    <color name="ds_shadow_xlarge_color">#3D0A0D14</color>
 
     <dimen name="ds_spacing_0">0dp</dimen>
     <dimen name="ds_spacing_2">2dp</dimen>
@@ -178,6 +190,8 @@
     <dimen name="ds_border_width_0">0dp</dimen>
     <dimen name="ds_border_width_05">0.5dp</dimen>
     <dimen name="ds_border_width_1">1dp</dimen>
+    <dimen name="ds_border_width_125">1.25dp</dimen>
+    <dimen name="ds_border_width_15">1.5dp</dimen>
     <dimen name="ds_border_width_2">2dp</dimen>
     <dimen name="ds_border_width_4">4dp</dimen>
     <dimen name="ds_corner_radius_0">0dp</dimen>
@@ -223,6 +237,52 @@
     <dimen name="ds_height_112">112dp</dimen>
     <dimen name="ds_height_128">128dp</dimen>
     <dimen name="ds_height_160">160dp</dimen>
+    <dimen name="ds_breakpoint_xsmall">0dp</dimen>
+    <dimen name="ds_breakpoint_small">480dp</dimen>
+    <dimen name="ds_breakpoint_medium">768dp</dimen>
+    <dimen name="ds_breakpoint_large">1024dp</dimen>
+    <dimen name="ds_breakpoint_xlarge">1440dp</dimen>
+    <dimen name="ds_shadow_xsmall_x">0dp</dimen>
+    <dimen name="ds_shadow_xsmall_y">2dp</dimen>
+    <dimen name="ds_shadow_xsmall_blur">4dp</dimen>
+    <dimen name="ds_shadow_xsmall_spread">0dp</dimen>
+    <dimen name="ds_shadow_small_x">0dp</dimen>
+    <dimen name="ds_shadow_small_y">2dp</dimen>
+    <dimen name="ds_shadow_small_blur">4dp</dimen>
+    <dimen name="ds_shadow_small_spread">0dp</dimen>
+    <dimen name="ds_shadow_small_2_x">0dp</dimen>
+    <dimen name="ds_shadow_small_2_y">4dp</dimen>
+    <dimen name="ds_shadow_small_2_blur">8dp</dimen>
+    <dimen name="ds_shadow_small_2_spread">-2dp</dimen>
+    <dimen name="ds_shadow_medium_x">0dp</dimen>
+    <dimen name="ds_shadow_medium_y">4dp</dimen>
+    <dimen name="ds_shadow_medium_blur">8dp</dimen>
+    <dimen name="ds_shadow_medium_spread">0dp</dimen>
+    <dimen name="ds_shadow_medium_2_x">0dp</dimen>
+    <dimen name="ds_shadow_medium_2_y">4dp</dimen>
+    <dimen name="ds_shadow_medium_2_blur">16dp</dimen>
+    <dimen name="ds_shadow_medium_2_spread">-4dp</dimen>
+    <dimen name="ds_shadow_large_x">0dp</dimen>
+    <dimen name="ds_shadow_large_y">8dp</dimen>
+    <dimen name="ds_shadow_large_blur">16dp</dimen>
+    <dimen name="ds_shadow_large_spread">0dp</dimen>
+    <dimen name="ds_shadow_large_2_x">0dp</dimen>
+    <dimen name="ds_shadow_large_2_y">4dp</dimen>
+    <dimen name="ds_shadow_large_2_blur">24dp</dimen>
+    <dimen name="ds_shadow_large_2_spread">-8dp</dimen>
+    <dimen name="ds_shadow_xlarge_x">0dp</dimen>
+    <dimen name="ds_shadow_xlarge_y">8dp</dimen>
+    <dimen name="ds_shadow_xlarge_blur">40dp</dimen>
+    <dimen name="ds_shadow_xlarge_spread">-12dp</dimen>
+    <dimen name="ds_focus_ring_x">0dp</dimen>
+    <dimen name="ds_focus_ring_y">0dp</dimen>
+    <dimen name="ds_focus_ring_blur">0dp</dimen>
+    <dimen name="ds_focus_ring_spread">4dp</dimen>
+    <dimen name="ds_blur_xsmall">4dp</dimen>
+    <dimen name="ds_blur_small">8dp</dimen>
+    <dimen name="ds_blur_medium">16dp</dimen>
+    <dimen name="ds_blur_large">32dp</dimen>
+    <dimen name="ds_blur_xlarge">64dp</dimen>
 
     <item name="ds_typography_display_xlarge_letter_spacing" format="float" type="dimen">-0.0078</item>
     <item name="ds_typography_display_large_letter_spacing" format="float" type="dimen">-0.0117</item>
@@ -243,6 +303,16 @@
     <item name="ds_typography_body_medium_letter_spacing" format="float" type="dimen">0</item>
     <item name="ds_typography_body_small_letter_spacing" format="float" type="dimen">0</item>
     <item name="ds_typography_body_xsmall_letter_spacing" format="float" type="dimen">0</item>
+    <item name="ds_opacity_0" format="float" type="dimen">0</item>
+    <item name="ds_opacity_04" format="float" type="dimen">0.04</item>
+    <item name="ds_opacity_08" format="float" type="dimen">0.08</item>
+    <item name="ds_opacity_12" format="float" type="dimen">0.12</item>
+    <item name="ds_opacity_16" format="float" type="dimen">0.16</item>
+    <item name="ds_opacity_24" format="float" type="dimen">0.24</item>
+    <item name="ds_opacity_40" format="float" type="dimen">0.4</item>
+    <item name="ds_opacity_60" format="float" type="dimen">0.6</item>
+    <item name="ds_opacity_80" format="float" type="dimen">0.8</item>
+    <item name="ds_opacity_100" format="float" type="dimen">1</item>
 
     <integer name="ds_typography_display_xlarge_font_weight">700</integer>
     <integer name="ds_typography_display_large_font_weight">700</integer>
@@ -263,6 +333,11 @@
     <integer name="ds_typography_body_medium_font_weight">400</integer>
     <integer name="ds_typography_body_small_font_weight">400</integer>
     <integer name="ds_typography_body_xsmall_font_weight">400</integer>
+    <integer name="ds_motion_duration_0">0</integer>
+    <integer name="ds_motion_duration_150">150</integer>
+    <integer name="ds_motion_duration_300">300</integer>
+    <integer name="ds_motion_duration_500">500</integer>
+    <integer name="ds_motion_duration_1000">1000</integer>
 
     <string name="ds_typography_display_xlarge_font_family" translatable="false">Inter</string>
     <string name="ds_typography_display_large_font_family" translatable="false">Inter</string>
@@ -283,4 +358,8 @@
     <string name="ds_typography_body_medium_font_family" translatable="false">Inter</string>
     <string name="ds_typography_body_small_font_family" translatable="false">Inter</string>
     <string name="ds_typography_body_xsmall_font_family" translatable="false">Inter</string>
+    <string name="ds_motion_easing_linear" translatable="false">cubic-bezier(0, 0, 1, 1)</string>
+    <string name="ds_motion_easing_in" translatable="false">cubic-bezier(0.42, 0, 1, 1)</string>
+    <string name="ds_motion_easing_out" translatable="false">cubic-bezier(0, 0, 0.58, 1)</string>
+    <string name="ds_motion_easing_in_out" translatable="false">cubic-bezier(0.42, 0, 0.58, 1)</string>
 </resources>

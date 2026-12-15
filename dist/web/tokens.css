@@ -73,10 +73,10 @@
   --ds-color-bg-active: #f1f5f9;
   --ds-color-fg-hover: #0a0d140a;
   --ds-color-fg-inverse-hover: #ffffff14;
-  --ds-color-bg-disabled: #0a0d140a;
-  --ds-color-fg-disabled: #0a0d140a;
-  --ds-color-border-disabled: #0a0d141f;
-  --ds-color-content-disabled: #0a0d143d;
+  --ds-color-bg-disabled: #0a0d140a; /* @deprecated Use --ds-opacity-40 on the disabled state instead. */
+  --ds-color-fg-disabled: #0a0d140a; /* @deprecated Use --ds-opacity-40 on the disabled state instead. */
+  --ds-color-border-disabled: #0a0d141f; /* @deprecated Use --ds-opacity-40 on the disabled state instead. */
+  --ds-color-content-disabled: #0a0d143d; /* @deprecated Use --ds-opacity-40 on the disabled state instead. */
   --ds-color-rose-primary: #e24468;
   --ds-color-rose-secondary: #fbe4eb;
   --ds-color-content-rose: #941636;
@@ -233,6 +233,8 @@
   --ds-border-width-0: 0px;
   --ds-border-width-05: 0.5px;
   --ds-border-width-1: 1px;
+  --ds-border-width-125: 1.25px;
+  --ds-border-width-15: 1.5px;
   --ds-border-width-2: 2px;
   --ds-border-width-4: 4px;
   --ds-corner-radius-0: 0px;
@@ -278,6 +280,87 @@
   --ds-height-112: 112px;
   --ds-height-128: 128px;
   --ds-height-160: 160px;
+  --ds-opacity-0: 0;
+  --ds-opacity-04: 0.04;
+  --ds-opacity-08: 0.08;
+  --ds-opacity-12: 0.12;
+  --ds-opacity-16: 0.16;
+  --ds-opacity-24: 0.24;
+  --ds-opacity-40: 0.4;
+  --ds-opacity-60: 0.6;
+  --ds-opacity-80: 0.8;
+  --ds-opacity-100: 1;
+  --ds-breakpoint-xsmall: 0px;
+  --ds-breakpoint-small: 480px;
+  --ds-breakpoint-medium: 768px;
+  --ds-breakpoint-large: 1024px;
+  --ds-breakpoint-xlarge: 1440px;
+  --ds-motion-duration-0: 0ms;
+  --ds-motion-duration-150: 150ms;
+  --ds-motion-duration-300: 300ms;
+  --ds-motion-duration-500: 500ms;
+  --ds-motion-duration-1000: 1000ms;
+  --ds-motion-easing-linear: cubic-bezier(0, 0, 1, 1);
+  --ds-motion-easing-in: cubic-bezier(0.42, 0, 1, 1);
+  --ds-motion-easing-out: cubic-bezier(0, 0, 0.58, 1);
+  --ds-motion-easing-in-out: cubic-bezier(0.42, 0, 0.58, 1);
+  --ds-shadow-xsmall-x: 0px;
+  --ds-shadow-xsmall-y: 2px;
+  --ds-shadow-xsmall-blur: 4px;
+  --ds-shadow-xsmall-spread: 0px;
+  --ds-shadow-xsmall-color: #0a0d140a;
+  --ds-shadow-small-x: 0px;
+  --ds-shadow-small-y: 2px;
+  --ds-shadow-small-blur: 4px;
+  --ds-shadow-small-spread: 0px;
+  --ds-shadow-small-color: #0a0d140a;
+  --ds-shadow-small-2-x: 0px;
+  --ds-shadow-small-2-y: 4px;
+  --ds-shadow-small-2-blur: 8px;
+  --ds-shadow-small-2-spread: -2px;
+  --ds-shadow-small-2-color: #0a0d1414;
+  --ds-shadow-medium-x: 0px;
+  --ds-shadow-medium-y: 4px;
+  --ds-shadow-medium-blur: 8px;
+  --ds-shadow-medium-spread: 0px;
+  --ds-shadow-medium-color: #0a0d140a;
+  --ds-shadow-medium-2-x: 0px;
+  --ds-shadow-medium-2-y: 4px;
+  --ds-shadow-medium-2-blur: 16px;
+  --ds-shadow-medium-2-spread: -4px;
+  --ds-shadow-medium-2-color: #0a0d141f;
+  --ds-shadow-large-x: 0px;
+  --ds-shadow-large-y: 8px;
+  --ds-shadow-large-blur: 16px;
+  --ds-shadow-large-spread: 0px;
+  --ds-shadow-large-color: #0a0d140a;
+  --ds-shadow-large-2-x: 0px;
+  --ds-shadow-large-2-y: 4px;
+  --ds-shadow-large-2-blur: 24px;
+  --ds-shadow-large-2-spread: -8px;
+  --ds-shadow-large-2-color: #0a0d1429;
+  --ds-shadow-xlarge-x: 0px;
+  --ds-shadow-xlarge-y: 8px;
+  --ds-shadow-xlarge-blur: 40px;
+  --ds-shadow-xlarge-spread: -12px;
+  --ds-shadow-xlarge-color: #0a0d143d;
+  --ds-focus-ring-x: 0px;
+  --ds-focus-ring-y: 0px;
+  --ds-focus-ring-blur: 0px;
+  --ds-focus-ring-spread: 4px;
+  --ds-blur-xsmall: 4px;
+  --ds-blur-small: 8px;
+  --ds-blur-medium: 16px;
+  --ds-blur-large: 32px;
+  --ds-blur-xlarge: 64px;
+
+  /* Joined values, ready for box-shadow */
+  --ds-shadow-xsmall: 0 2px 4px 0 #0a0d140a;
+  --ds-shadow-small: 0 2px 4px 0 #0a0d140a, 0 4px 8px -2px #0a0d1414;
+  --ds-shadow-medium: 0 4px 8px 0 #0a0d140a, 0 4px 16px -4px #0a0d141f;
+  --ds-shadow-large: 0 8px 16px 0 #0a0d140a, 0 4px 24px -8px #0a0d1429;
+  --ds-shadow-xlarge: 0 8px 40px -12px #0a0d143d;
+  --ds-focus-ring: 0 0 0 4px;
 }
 
 [data-theme="dark"] {
@@ -353,10 +436,10 @@
   --ds-color-bg-active: #22282f;
   --ds-color-fg-hover: #ffffff14;
   --ds-color-fg-inverse-hover: #0a0d140a;
-  --ds-color-bg-disabled: #ffffff14;
-  --ds-color-fg-disabled: #ffffff14;
-  --ds-color-border-disabled: #ffffff1f;
-  --ds-color-content-disabled: #ffffff3d;
+  --ds-color-bg-disabled: #ffffff14; /* @deprecated Use --ds-opacity-40 on the disabled state instead. */
+  --ds-color-fg-disabled: #ffffff14; /* @deprecated Use --ds-opacity-40 on the disabled state instead. */
+  --ds-color-border-disabled: #ffffff1f; /* @deprecated Use --ds-opacity-40 on the disabled state instead. */
+  --ds-color-content-disabled: #ffffff3d; /* @deprecated Use --ds-opacity-40 on the disabled state instead. */
   --ds-color-rose-primary: #e6607f;
   --ds-color-rose-secondary: #77102e;
   --ds-color-content-rose: #ffffff;

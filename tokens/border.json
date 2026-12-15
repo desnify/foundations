@@ -11,6 +11,14 @@
     "$value": "{Border.border-1}",
     "$type": "number"
   },
+  "--ds-border-width-125": {
+    "$value": "{Border.border-125}",
+    "$type": "number"
+  },
+  "--ds-border-width-15": {
+    "$value": "{Border.border-15}",
+    "$type": "number"
+  },
   "--ds-border-width-2": {
     "$value": "{Border.border-2}",
     "$type": "number"

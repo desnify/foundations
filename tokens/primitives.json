@@ -1178,11 +1178,230 @@
       "$value": 1,
       "$type": "number"
     },
+    "border-125": {
+      "$value": 1.25,
+      "$type": "number"
+    },
+    "border-15": {
+      "$value": 1.5,
+      "$type": "number"
+    },
     "border-2": {
       "$value": 2,
       "$type": "number"
     },
     "border-4": {
+      "$value": 4,
+      "$type": "number"
+    }
+  },
+  "Opacity": {
+    "opacity-0": {
+      "$value": 0,
+      "$type": "number"
+    },
+    "opacity-04": {
+      "$value": 4,
+      "$type": "number"
+    },
+    "opacity-08": {
+      "$value": 8,
+      "$type": "number"
+    },
+    "opacity-12": {
+      "$value": 12,
+      "$type": "number"
+    },
+    "opacity-16": {
+      "$value": 16,
+      "$type": "number"
+    },
+    "opacity-24": {
+      "$value": 24,
+      "$type": "number"
+    },
+    "opacity-40": {
+      "$value": 40,
+      "$type": "number"
+    },
+    "opacity-60": {
+      "$value": 60,
+      "$type": "number"
+    },
+    "opacity-80": {
+      "$value": 80,
+      "$type": "number"
+    },
+    "opacity-100": {
+      "$value": 100,
+      "$type": "number"
+    }
+  },
+  "Breakpoint": {
+    "breakpoint-0": {
+      "$value": 0,
+      "$type": "number"
+    },
+    "breakpoint-480": {
+      "$value": 480,
+      "$type": "number"
+    },
+    "breakpoint-768": {
+      "$value": 768,
+      "$type": "number"
+    },
+    "breakpoint-1024": {
+      "$value": 1024,
+      "$type": "number"
+    },
+    "breakpoint-1440": {
+      "$value": 1440,
+      "$type": "number"
+    }
+  },
+  "Motion": {
+    "duration-0": {
+      "$value": {
+        "value": 0,
+        "unit": "ms"
+      },
+      "$type": "duration"
+    },
+    "duration-150": {
+      "$value": {
+        "value": 150,
+        "unit": "ms"
+      },
+      "$type": "duration"
+    },
+    "duration-300": {
+      "$value": {
+        "value": 300,
+        "unit": "ms"
+      },
+      "$type": "duration"
+    },
+    "duration-500": {
+      "$value": {
+        "value": 500,
+        "unit": "ms"
+      },
+      "$type": "duration"
+    },
+    "duration-1000": {
+      "$value": {
+        "value": 1000,
+        "unit": "ms"
+      },
+      "$type": "duration"
+    },
+    "easing-linear": {
+      "$value": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "$type": "cubicBezier"
+    },
+    "easing-in": {
+      "$value": [
+        0.42,
+        0,
+        1,
+        1
+      ],
+      "$type": "cubicBezier"
+    },
+    "easing-out": {
+      "$value": [
+        0,
+        0,
+        0.58,
+        1
+      ],
+      "$type": "cubicBezier"
+    },
+    "easing-in-out": {
+      "$value": [
+        0.42,
+        0,
+        0.58,
+        1
+      ],
+      "$type": "cubicBezier"
+    }
+  },
+  "Effects": {
+    "position-0": {
+      "$value": 0,
+      "$type": "number"
+    },
+    "position-2": {
+      "$value": 2,
+      "$type": "number"
+    },
+    "position-4": {
+      "$value": 4,
+      "$type": "number"
+    },
+    "position-8": {
+      "$value": 8,
+      "$type": "number"
+    },
+    "blur-0": {
+      "$value": 0,
+      "$type": "number"
+    },
+    "blur-4": {
+      "$value": 4,
+      "$type": "number"
+    },
+    "blur-8": {
+      "$value": 8,
+      "$type": "number"
+    },
+    "blur-16": {
+      "$value": 16,
+      "$type": "number"
+    },
+    "blur-24": {
+      "$value": 24,
+      "$type": "number"
+    },
+    "blur-32": {
+      "$value": 32,
+      "$type": "number"
+    },
+    "blur-40": {
+      "$value": 40,
+      "$type": "number"
+    },
+    "blur-64": {
+      "$value": 64,
+      "$type": "number"
+    },
+    "spread-minus-12": {
+      "$value": -12,
+      "$type": "number"
+    },
+    "spread-minus-8": {
+      "$value": -8,
+      "$type": "number"
+    },
+    "spread-minus-4": {
+      "$value": -4,
+      "$type": "number"
+    },
+    "spread-minus-2": {
+      "$value": -2,
+      "$type": "number"
+    },
+    "spread-0": {
+      "$value": 0,
+      "$type": "number"
+    },
+    "spread-4": {
       "$value": 4,
       "$type": "number"
     }

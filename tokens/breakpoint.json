@@ -1,0 +1,22 @@
+{
+  "--ds-breakpoint-xsmall": {
+    "$value": "{Breakpoint.breakpoint-0}",
+    "$type": "number"
+  },
+  "--ds-breakpoint-small": {
+    "$value": "{Breakpoint.breakpoint-480}",
+    "$type": "number"
+  },
+  "--ds-breakpoint-medium": {
+    "$value": "{Breakpoint.breakpoint-768}",
+    "$type": "number"
+  },
+  "--ds-breakpoint-large": {
+    "$value": "{Breakpoint.breakpoint-1024}",
+    "$type": "number"
+  },
+  "--ds-breakpoint-xlarge": {
+    "$value": "{Breakpoint.breakpoint-1440}",
+    "$type": "number"
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "Shadow": {
+    "--ds-shadow-xsmall-x": {
+      "$value": "{Effects.position-0}",
+      "$type": "number"
+    },
+    "--ds-shadow-xsmall-y": {
+      "$value": "{Effects.position-2}",
+      "$type": "number"
+    },
+    "--ds-shadow-xsmall-blur": {
+      "$value": "{Effects.blur-4}",
+      "$type": "number"
+    },
+    "--ds-shadow-xsmall-spread": {
+      "$value": "{Effects.spread-0}",
+      "$type": "number"
+    },
+    "--ds-shadow-xsmall-color": {
+      "$value": "{Alpha Colors.Black.black-04}",
+      "$type": "color"
+    },
+    "--ds-shadow-small-x": {
+      "$value": "{Effects.position-0}",
+      "$type": "number"
+    },
+    "--ds-shadow-small-y": {
+      "$value": "{Effects.position-2}",
+      "$type": "number"
+    },
+    "--ds-shadow-small-blur": {
+      "$value": "{Effects.blur-4}",
+      "$type": "number"
+    },
+    "--ds-shadow-small-spread": {
+      "$value": "{Effects.spread-0}",
+      "$type": "number"
+    },
+    "--ds-shadow-small-color": {
+      "$value": "{Alpha Colors.Black.black-04}",
+      "$type": "color"
+    },
+    "--ds-shadow-small-2-x": {
+      "$value": "{Effects.position-0}",
+      "$type": "number"
+    },
+    "--ds-shadow-small-2-y": {
+      "$value": "{Effects.position-4}",
+      "$type": "number"
+    },
+    "--ds-shadow-small-2-blur": {
+      "$value": "{Effects.blur-8}",
+      "$type": "number"
+    },
+    "--ds-shadow-small-2-spread": {
+      "$value": "{Effects.spread-minus-2}",
+      "$type": "number"
+    },
+    "--ds-shadow-small-2-color": {
+      "$value": "{Alpha Colors.Black.black-08}",
+      "$type": "color"
+    },
+    "--ds-shadow-medium-x": {
+      "$value": "{Effects.position-0}",
+      "$type": "number"
+    },
+    "--ds-shadow-medium-y": {
+      "$value": "{Effects.position-4}",
+      "$type": "number"
+    },
+    "--ds-shadow-medium-blur": {
+      "$value": "{Effects.blur-8}",
+      "$type": "number"
+    },
+    "--ds-shadow-medium-spread": {
+      "$value": "{Effects.spread-0}",
+      "$type": "number"
+    },
+    "--ds-shadow-medium-color": {
+      "$value": "{Alpha Colors.Black.black-04}",
+      "$type": "color"
+    },
+    "--ds-shadow-medium-2-x": {
+      "$value": "{Effects.position-0}",
+      "$type": "number"
+    },
+    "--ds-shadow-medium-2-y": {
+      "$value": "{Effects.position-4}",
+      "$type": "number"
+    },
+    "--ds-shadow-medium-2-blur": {
+      "$value": "{Effects.blur-16}",
+      "$type": "number"
+    },
+    "--ds-shadow-medium-2-spread": {
+      "$value": "{Effects.spread-minus-4}",
+      "$type": "number"
+    },
+    "--ds-shadow-medium-2-color": {
+      "$value": "{Alpha Colors.Black.black-12}",
+      "$type": "color"
+    },
+    "--ds-shadow-large-x": {
+      "$value": "{Effects.position-0}",
+      "$type": "number"
+    },
+    "--ds-shadow-large-y": {
+      "$value": "{Effects.position-8}",
+      "$type": "number"
+    },
+    "--ds-shadow-large-blur": {
+      "$value": "{Effects.blur-16}",
+      "$type": "number"
+    },
+    "--ds-shadow-large-spread": {
+      "$value": "{Effects.spread-0}",
+      "$type": "number"
+    },
+    "--ds-shadow-large-color": {
+      "$value": "{Alpha Colors.Black.black-04}",
+      "$type": "color"
+    },
+    "--ds-shadow-large-2-x": {
+      "$value": "{Effects.position-0}",
+      "$type": "number"
+    },
+    "--ds-shadow-large-2-y": {
+      "$value": "{Effects.position-4}",
+      "$type": "number"
+    },
+    "--ds-shadow-large-2-blur": {
+      "$value": "{Effects.blur-24}",
+      "$type": "number"
+    },
+    "--ds-shadow-large-2-spread": {
+      "$value": "{Effects.spread-minus-8}",
+      "$type": "number"
+    },
+    "--ds-shadow-large-2-color": {
+      "$value": "{Alpha Colors.Black.black-16}",
+      "$type": "color"
+    },
+    "--ds-shadow-xlarge-x": {
+      "$value": "{Effects.position-0}",
+      "$type": "number"
+    },
+    "--ds-shadow-xlarge-y": {
+      "$value": "{Effects.position-8}",
+      "$type": "number"
+    },
+    "--ds-shadow-xlarge-blur": {
+      "$value": "{Effects.blur-40}",
+      "$type": "number"
+    },
+    "--ds-shadow-xlarge-spread": {
+      "$value": "{Effects.spread-minus-12}",
+      "$type": "number"
+    },
+    "--ds-shadow-xlarge-color": {
+      "$value": "{Alpha Colors.Black.black-24}",
+      "$type": "color"
+    }
+  },
+  "Focus Ring": {
+    "--ds-focus-ring-x": {
+      "$value": "{Effects.position-0}",
+      "$type": "number"
+    },
+    "--ds-focus-ring-y": {
+      "$value": "{Effects.position-0}",
+      "$type": "number"
+    },
+    "--ds-focus-ring-blur": {
+      "$value": "{Effects.blur-0}",
+      "$type": "number"
+    },
+    "--ds-focus-ring-spread": {
+      "$value": "{Effects.spread-4}",
+      "$type": "number"
+    }
+  },
+  "Blur": {
+    "--ds-blur-xsmall": {
+      "$value": "{Effects.blur-4}",
+      "$type": "number"
+    },
+    "--ds-blur-small": {
+      "$value": "{Effects.blur-8}",
+      "$type": "number"
+    },
+    "--ds-blur-medium": {
+      "$value": "{Effects.blur-16}",
+      "$type": "number"
+    },
+    "--ds-blur-large": {
+      "$value": "{Effects.blur-32}",
+      "$type": "number"
+    },
+    "--ds-blur-xlarge": {
+      "$value": "{Effects.blur-64}",
+      "$type": "number"
+    }
+  }
+}
